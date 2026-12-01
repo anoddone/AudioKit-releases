@@ -1,10 +1,10 @@
 {
   "name": "AudioKit main firmware",
-  "version": "2.3.1",
+  "version": "2.3.2",
   "date": "2026-12-01",
-  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/test/AudioKit-2.3.1.bin",
+  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/test/AudioKit-2.3.2.bin",
   "size": 2003920,
-  "sha256": "e5b373811cff4361c1c1cb86e03b22214df381cb37faa4f4beed01dcf695e5f2",
-  "sig": "MEQCIANGnC4MqVjNw2AduSZjR0FuFYK6B6pDUhAeqzJxmT0nAiBlgA0t+kJeEQSI1QTULOS5iwC40BS1viCM529DVMRZOw==",
+  "sha256": "03d579154f732e10f62efce5d0b38181f580919c5eed79641202e1ae929b51e7",
+  "sig": "MEQCIHkvNglljP1P4d4vG5Z9OK0Ck2jxHlf4Q8CbuccAJ6wNAiA3Dq4HS8GKsh9eNhiWN7PNefHXTBKCx2y5FdserSb3aA==",
   "notes": "Test release.\nSecond line of notes."
 }
