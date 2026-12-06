@@ -1,10 +1,10 @@
 {
   "name": "AudioKit main firmware",
-  "version": "2.3.0",
-  "date": "2026-12-01",
-  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.3.0.bin",
-  "size": 1994608,
-  "sha256": "d5ce491565ff53f364dae163f4dab960fe8ced33af85a02419a591e016f69db6",
-  "sig": "MEYCIQDrHfSLzO7hJMpn+82DzUm3o7XWOOusi3pjbyFRmgbs/QIhAOnCV84an/27OZvx4JH/wHPH4Yg/ErszQbrU7cJkgUhQ",
-  "notes": "New Library page: browse and search your music on the phone without stopping what is playing. Tap a song or folder to play it now or add it to Up next.\nSimpler Speakers page: tap Connect next to a speaker to switch to it. No restart needed.\nSoftware updates: the AudioKit tells you when a new version is ready. Tap Install update to get it.\nFixes: no more short dropouts after a restart, speaker names stay with the right speaker, and a speaker that would not reconnect now recovers by itself."
+  "version": "2.4.0",
+  "date": "2026-12-06",
+  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.4.0.bin",
+  "size": 2042672,
+  "sha256": "826678a43636ab2d2c65d786346219ef6b2168833f25cfff733de6a279c4f963",
+  "sig": "MEUCIFOIsF+nMNzCBAhI3zFTLG09stzKpPlJtQCQ3sAWEvEcAiEAyfnn6la044mkFoIbswkwVd+f5twto3zvLESi7CrdAR4=",
+  "notes": "- Speakers and WiFi networks are remembered. Switch on any speaker you have used and the AudioKit connects to it by itself. It also joins any WiFi network you have saved that is in range.\n- Sony headphones and similar now connect on the first try.\n- Library: Most played, Recently played and Never played. Genres and album covers when the card has a library index.\n- Even volume: songs play at about the same loudness.\n- MP3 files show their length and can be skipped through.\n- Music starts in seconds at power-up, even with a large card."
 }
