@@ -1,10 +1,10 @@
 {
   "name": "AudioKit main firmware",
-  "version": "2.4.1",
-  "date": "2026-12-06",
-  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.4.1.bin",
-  "size": 2044960,
-  "sha256": "907a4d20de5867de3664afbe0222280dac51ce6a2a4d9f14dc94017f365c15c1",
-  "sig": "MEQCIBxGyLawYjXPH9Hff9t3F4xQ2v1JzW+rJ+zkMhY9ZzJqAiB7nr5s/oSvwn0P7jURyMxpnHq4iiFqZ6cSf1N18TNVMw==",
-  "notes": "- Fixed: Find station said \"Out of memory\" and found nothing. It works again.\n- Includes everything in 2.4.0: remembered speakers and WiFi networks, Sony headphones connect on the first try, Most played / Recently played / Never played, genres and album covers, even volume, MP3 skipping, and music in seconds at power-up."
+  "version": "2.4.2",
+  "date": "2026-12-08",
+  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.4.2.bin",
+  "size": 2047296,
+  "sha256": "1d4ef9126570b181a4621b3ecb30f33f89b0581c8c345842fc1d7148d61d104e",
+  "sig": "MEYCIQD+QOnDZ9iu3lH8sLsOF5sX2yiyDMPCCmHoWh//kgQqRwIhAP65crg3qnhCE2eap6v9xjdrbmWTVHG/vPVgDobS9Fw6",
+  "notes": "- Fixed: MP3 songs no longer stop to buffer on a Bluetooth speaker.\n- Fixed: songs are no longer skipped now and then (\"no audio\"), and album covers load fully.\n- Fixed: Bluetooth receivers with many sound formats (such as the 1Mii B06S+) now connect.\n- After a restart the AudioKit goes back to the speaker you used last, even when another of your speakers answers first.\n- Speaker page: speakers stay in the order they are found, and each shows its signal strength."
 }
