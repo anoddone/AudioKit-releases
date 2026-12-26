@@ -1,10 +1,10 @@
 {
   "name": "AudioKit main firmware",
-  "version": "2.4.2",
-  "date": "2026-12-08",
-  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.4.2.bin",
-  "size": 2047296,
-  "sha256": "1d4ef9126570b181a4621b3ecb30f33f89b0581c8c345842fc1d7148d61d104e",
-  "sig": "MEYCIQD+QOnDZ9iu3lH8sLsOF5sX2yiyDMPCCmHoWh//kgQqRwIhAP65crg3qnhCE2eap6v9xjdrbmWTVHG/vPVgDobS9Fw6",
-  "notes": "- Fixed: MP3 songs no longer stop to buffer on a Bluetooth speaker.\n- Fixed: songs are no longer skipped now and then (\"no audio\"), and album covers load fully.\n- Fixed: Bluetooth receivers with many sound formats (such as the 1Mii B06S+) now connect.\n- After a restart the AudioKit goes back to the speaker you used last, even when another of your speakers answers first.\n- Speaker page: speakers stay in the order they are found, and each shows its signal strength."
+  "version": "2.5.0",
+  "date": "2026-12-26",
+  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.5.0.bin",
+  "size": 2047968,
+  "sha256": "f8b7df0dd8ef6e7b4cef7b14f2e91bcb918e484bafb091feb2c64d93b9d6dcae",
+  "sig": "MEYCIQCuCKbqPBkk5WONKjwg5/xBV1EOhOLt2zqNb1wvC9IUbgIhAIyrHgGPzxubBQKNYNUqAmLU/oYGn7N725NgZ0/q5dmJ",
+  "notes": "- Library, Browse: going back up, say from an artist to the full list, opens the list at the artist you just left instead of at the top.\n- Library: while a song from Up next plays, the line under it now says \"Then back to\" the album or playlist that carries on afterwards. It used to say \"From\", as if the song belonged to it."
 }
