@@ -1,10 +1,10 @@
 {
   "name": "AudioKit main firmware",
-  "version": "2.5.0",
-  "date": "2026-12-26",
-  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.5.0.bin",
-  "size": 2047968,
-  "sha256": "f8b7df0dd8ef6e7b4cef7b14f2e91bcb918e484bafb091feb2c64d93b9d6dcae",
-  "sig": "MEYCIQCuCKbqPBkk5WONKjwg5/xBV1EOhOLt2zqNb1wvC9IUbgIhAIyrHgGPzxubBQKNYNUqAmLU/oYGn7N725NgZ0/q5dmJ",
-  "notes": "- Library, Browse: going back up, say from an artist to the full list, opens the list at the artist you just left instead of at the top.\n- Library: while a song from Up next plays, the line under it now says \"Then back to\" the album or playlist that carries on afterwards. It used to say \"From\", as if the song belonged to it."
+  "version": "2.6.0",
+  "date": "2026-12-28",
+  "url": "https://raw.githubusercontent.com/anoddone/AudioKit-releases/main/main/AudioKit-2.6.0.bin",
+  "size": 2055600,
+  "sha256": "8a9518626ae9dd4f90909924fb35c8210a9f8fea1bfe39a79372ec6c29755593",
+  "sig": "MEYCIQD/jvPlO9OuATY7q7/RZWjmwPhi0XuapnUvM5s5oraxZwIhAJ8r0F8Ti5W9CITEsqEN7phedGeyCy/2WYpgxCYum6Xq",
+  "notes": "- Switching speakers no longer makes the AudioKit lose WiFi or restart: WiFi and Bluetooth were running out of memory.\n- If WiFi stops working, the AudioKit now notices, reconnects by itself and starts the radio again.\n- Speaker page: tells you when a speaker is stuck and needs to be switched off for 10 seconds. The AudioKit no longer restarts because of it.\n- While your usual speaker is connected, other speakers can no longer interrupt it by calling in."
 }
